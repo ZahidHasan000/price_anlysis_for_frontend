@@ -136,7 +136,8 @@ export default function CreateUserForm() {
 
         // const amenitiesArray = amenities.split(',').map(item => item.trim());
 
-        fetch('http://localhost:5051/predict', {
+        // fetch('http://localhost:5051/predict', {
+        fetch(`${process.env.REACT_APP_POST_BASE_URL}/predict`, {
             method: 'POST',
             // method: 'OPTION',
             headers: {
